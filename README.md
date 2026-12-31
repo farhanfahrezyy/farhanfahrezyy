@@ -1,54 +1,21 @@
-### Hi, I'm Farhan Fahrezy
+Full-stack and mobile developer in Bogor, Indonesia. I build web apps with Laravel and Next.js, and mobile apps with Flutter.
 
-Full-Stack Developer based in Bogor, Indonesia.  
-I build fast, practical web applications, backend services, and AI-powered tools.
+I studied Software Engineering Technology at IPB University (2022–2026) and worked on mobile development at PT Fahove Teknologi Indonesia in 2025.
 
----
+## Projects
 
-### Tech Stack
+- **[Zofint](https://farhanfahrezyy.vercel.app/projects/9-zofint)**: personal finance app with budgets, accounts and spending reports. Next.js, TypeScript, Drizzle, PostgreSQL.
+- **[Cuisiné](https://github.com/farhanfahrezyy/cuisine-website)**: recipe site that recommends dishes by cuisine, spice level and ingredients. Premium recipes unlock once an admin approves the payment. Laravel, MySQL.
+- **[SwiftCare](https://github.com/setiadyanwar/SwiftCare)**: Android donation app, made as a team. I worked on the login, register, donate, profile and settings screens. Java, Firebase.
+- **[TerraScan](https://github.com/TerraScanId/TerraScan)**: Android app that suggests crops from a photo of the soil, made by a team of five. Java, TensorFlow Lite, Firebase.
 
-**Languages**  
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+## Stack
 
-**Frontend**  
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![Inertia.js](https://img.shields.io/badge/Inertia.js-9553E9?style=flat-square&logo=inertia&logoColor=white)
+- **Web:** PHP, Laravel, Filament, TypeScript, React, Next.js, Tailwind CSS
+- **Mobile:** Flutter, Java (Android)
+- **Data:** MySQL, PostgreSQL, Drizzle
+- **Also:** Python, Cloudflare Workers
 
-**Backend & Mobile**  
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
-![Filament](https://img.shields.io/badge/Filament-D97706?style=flat-square&logo=laravel&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+## Contact
 
-**Data, Cloud & Tools**  
-![Drizzle ORM](https://img.shields.io/badge/Drizzle-C5F74F?style=flat-square&logo=drizzle&logoColor=black)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-F38020?style=flat-square&logo=cloudflareworkers&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-
----
-
-### Focus Areas
-
-- **Full-Stack Web Systems** — Building production dashboards, business portals, and SaaS apps with Laravel, Next.js, and React.
-- **AI & Backend Services** — Designing LLM workspaces, evaluation pipelines, and scalable workers with Python, FastAPI, and Go.
-- **Mobile & Edge** — Shipping cross-platform apps with Flutter and lightweight services on Cloudflare Workers.
-
----
-
-### Connect
-
-[![GitHub](https://img.shields.io/badge/GitHub-farhanfahrezyy-18181b?style=flat-square&logo=github&logoColor=white)](https://github.com/farhanfahrezyy)
+[Portfolio](https://farhanfahrezyy.vercel.app) · [LinkedIn](https://www.linkedin.com/in/farhanfahrezyy/)
