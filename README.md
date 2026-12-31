@@ -1,21 +1,40 @@
-Full-stack and mobile developer in Bogor, Indonesia. I build web apps with Laravel and Next.js, and mobile apps with Flutter.
+<img src="assets/banner.svg" width="100%" alt="Farhan Fahrezy, software engineer in Bogor, Indonesia. Web apps, mobile apps and AI tools.">
 
-I studied Software Engineering Technology at IPB University (2022–2026) and worked on mobile development at PT Fahove Teknologi Indonesia in 2025.
+### Web apps
 
-## Projects
+Dashboards, Filament admin panels and SaaS products, from the database to the interface.
 
-- **[Zofint](https://farhanfahrezyy.vercel.app/projects/9-zofint)**: personal finance app with budgets, accounts and spending reports. Next.js, TypeScript, Drizzle, PostgreSQL.
-- **[Cuisiné](https://github.com/farhanfahrezyy/cuisine-website)**: recipe site that recommends dishes by cuisine, spice level and ingredients. Premium recipes unlock once an admin approves the payment. Laravel, MySQL.
-- **[SwiftCare](https://github.com/setiadyanwar/SwiftCare)**: Android donation app, made as a team. I worked on the login, register, donate, profile and settings screens. Java, Firebase.
-- **[TerraScan](https://github.com/TerraScanId/TerraScan)**: Android app that suggests crops from a photo of the soil, made by a team of five. Java, TensorFlow Lite, Firebase.
+![Laravel](assets/stack/laravel.svg)
+![PHP](assets/stack/php.svg)
+![TypeScript](assets/stack/typescript.svg)
+![React](assets/stack/react.svg)
+![Next.js](assets/stack/nextjs.svg)
+![Tailwind CSS](assets/stack/tailwind.svg)
 
-## Stack
+### Mobile apps
 
-- **Web:** PHP, Laravel, Filament, TypeScript, React, Next.js, Tailwind CSS
-- **Mobile:** Flutter, Java (Android)
-- **Data:** MySQL, PostgreSQL, Drizzle
-- **Also:** Python, Cloudflare Workers
+Cross-platform apps in Flutter, and native Android in Java.
 
-## Contact
+![Flutter](assets/stack/flutter.svg)
+![Dart](assets/stack/dart.svg)
+![Android (Java)](assets/stack/android.svg)
+![Firebase](assets/stack/firebase.svg)
 
-[Portfolio](https://farhanfahrezyy.vercel.app) · [LinkedIn](https://www.linkedin.com/in/farhanfahrezyy/)
+### AI tools
+
+LLM features that review documents, summarise data and answer questions from your own files.
+
+![Python](assets/stack/python.svg)
+![LangChain](assets/stack/langchain.svg)
+![Gemini API](assets/stack/gemini.svg)
+
+### Data and hosting
+
+![MySQL](assets/stack/mysql.svg)
+![PostgreSQL](assets/stack/postgresql.svg)
+![Drizzle](assets/stack/drizzle.svg)
+![Cloudflare Workers](assets/stack/cloudflare-workers.svg)
+
+### Work with me
+
+See my work on [my portfolio](https://farhanfahrezyy.vercel.app) or message me on [LinkedIn](https://www.linkedin.com/in/farhanfahrezyy/).
