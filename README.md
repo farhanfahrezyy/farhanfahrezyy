@@ -1,57 +1,57 @@
-<img src="assets/banner.svg" width="100%" alt="Muhammad Farhan Fahrezy, software engineer in Bogor, Indonesia. Web apps, mobile apps and AI tools.">
+<img src="assets/profile-banner.svg" width="100%" alt="Muhammad Farhan Fahrezy, software engineer in Bogor, Indonesia. Web apps, mobile apps and AI tools.">
 
 ### Web apps
 
 Dashboards, Filament admin panels and SaaS products, from the database to the interface.
 
-![Laravel](assets/stack/laravel.svg)
-![PHP](assets/stack/php.svg)
-![JavaScript](assets/stack/javascript.svg)
-![TypeScript](assets/stack/typescript.svg)
-![React](assets/stack/react.svg)
-![Next.js](assets/stack/nextjs.svg)
-![Tailwind CSS](assets/stack/tailwind.svg)
+![Laravel](assets/tech/laravel.svg)
+![PHP](assets/tech/php.svg)
+![JavaScript](assets/tech/javascript.svg)
+![TypeScript](assets/tech/typescript.svg)
+![React](assets/tech/react.svg)
+![Next.js](assets/tech/nextjs.svg)
+![Tailwind CSS](assets/tech/tailwind.svg)
 
 ### Backend and APIs
 
 REST APIs with authentication, shared by web and mobile clients.
 
-![REST API](assets/stack/rest-api.svg)
-![.NET](assets/stack/dotnet.svg)
-![FastAPI](assets/stack/fastapi.svg)
-![Node.js](assets/stack/nodejs.svg)
-![Express](assets/stack/express.svg)
+![REST API](assets/tech/rest-api.svg)
+![.NET](assets/tech/dotnet.svg)
+![FastAPI](assets/tech/fastapi.svg)
+![Node.js](assets/tech/nodejs.svg)
+![Express](assets/tech/express.svg)
 
 ### Mobile apps
 
 Cross-platform apps in Flutter, and native Android in Kotlin and Java.
 
-![Flutter](assets/stack/flutter.svg)
-![Dart](assets/stack/dart.svg)
-![Android](assets/stack/android.svg)
-![Kotlin](assets/stack/kotlin.svg)
-![Firebase](assets/stack/firebase.svg)
+![Flutter](assets/tech/flutter.svg)
+![Dart](assets/tech/dart.svg)
+![Android](assets/tech/android.svg)
+![Kotlin](assets/tech/kotlin.svg)
+![Firebase](assets/tech/firebase.svg)
 
 ### AI tools
 
 LLM features that review documents and answer questions from your files, with scored evaluations.
 
-![Python](assets/stack/python.svg)
-![LangChain](assets/stack/langchain.svg)
-![Gemini API](assets/stack/gemini.svg)
-![Chroma DB](assets/stack/chroma.svg)
-![DeepEval](assets/stack/deepeval.svg)
-![Ragas](assets/stack/ragas.svg)
+![Python](assets/tech/python.svg)
+![LangChain](assets/tech/langchain.svg)
+![Gemini API](assets/tech/gemini.svg)
+![Chroma DB](assets/tech/chroma.svg)
+![DeepEval](assets/tech/deepeval.svg)
+![Ragas](assets/tech/ragas.svg)
 
 ### Data and hosting
 
-![MySQL](assets/stack/mysql.svg)
-![PostgreSQL](assets/stack/postgresql.svg)
-![SQL Server](assets/stack/sql-server.svg)
-![Drizzle](assets/stack/drizzle.svg)
-![Prisma](assets/stack/prisma.svg)
-![Docker](assets/stack/docker.svg)
-![Cloudflare Workers](assets/stack/cloudflare-workers.svg)
+![MySQL](assets/tech/mysql.svg)
+![PostgreSQL](assets/tech/postgresql.svg)
+![SQL Server](assets/tech/sql-server.svg)
+![Drizzle](assets/tech/drizzle.svg)
+![Prisma](assets/tech/prisma.svg)
+![Docker](assets/tech/docker.svg)
+![Cloudflare Workers](assets/tech/cloudflare-workers.svg)
 
 ### Work with me
 
